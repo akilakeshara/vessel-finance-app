@@ -1,0 +1,38 @@
+name: dinadi_app
+description: A Fishing Vessel Fund Analytics App for DINADI.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '^3.9.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # --- UI Icons ---
+  cupertino_icons: ^1.0.6
+  
+  # --- New Features for DINADI ---
+  intl: ^0.19.0           # Date formatting
+  sqflite: ^2.3.0         # Database
+  path: ^1.8.3            # File paths
+  fl_chart: ^0.66.0       # Charts
+  pdf: ^3.10.4            # PDF generation
+  printing: ^5.11.0       # PDF printing/sharing
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+# --- APP ICON CONFIG ---
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: false
+  image_path: "assets/icon/icon.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
